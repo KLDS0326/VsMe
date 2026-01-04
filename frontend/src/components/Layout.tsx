@@ -1,4 +1,3 @@
-import React from 'react';
 import { Outlet } from 'react-router-dom';
 // Navigation Component
 import BottomNavigation from './BottomNavigation';

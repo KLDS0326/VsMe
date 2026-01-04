@@ -159,7 +159,7 @@ export const useStore = create<ActivityState>()(
             resetTimer: () => set({ elapsedTime: 0, isRunning: false, isPaused: false, startTime: null }),
 
             setSelection: (field, value) => {
-                set((state) => {
+                set(() => {
                     const updates: Partial<ActivityState> = {};
                     if (field === 'category') {
                         updates.selectedCategoryId = value;
