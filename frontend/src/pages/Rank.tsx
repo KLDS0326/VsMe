@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, Medal, User, Plus, Trash2 } from 'lucide-react';
 import { clsx } from 'clsx';
 import { useStore, RankGoal, RankDefinition } from '../store/useStore';
@@ -32,7 +32,6 @@ const Rank = () => {
     // Reset defaults when activity changes
     useEffect(() => {
         if (selectedHistoryId) {
-            const def = historyOptions.find(h => h.id === selectedHistoryId);
             setCriteria('value');
             setOrder('desc');
         }

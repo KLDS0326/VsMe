@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Play, Pause, Square, MapPin, Check, Plus, Trash2, X } from 'lucide-react';
+import { Play, Pause, Square, MapPin, Check, Plus, Trash2 } from 'lucide-react';
 import { clsx } from 'clsx';
 import { useStore, ActivityRecord } from '../store/useStore';
 

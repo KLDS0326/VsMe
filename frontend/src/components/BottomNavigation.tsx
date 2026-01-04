@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { NavLink } from 'react-router-dom';
 import { Timer, Trophy } from 'lucide-react';
 import { twMerge } from 'tailwind-merge';
